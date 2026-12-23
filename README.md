@@ -6,6 +6,7 @@ Build apps. Work with AI.
 Bangstick is a Windows workspace that brings AI agents, a browser, files, and creative tools together on your computer. Connect local models, external AI services, or CLI agents and work with them in the same environment.
 
 [Website](https://bangstick.space/)
+[Documentation (English)](https://bangsfactory.github.io/Bangstick-Docs/) | [한국어](https://bangsfactory.github.io/Bangstick-Docs/ko/) | [AI Agents (llms.txt)](https://bangsfactory.github.io/Bangstick-Docs/llms.txt)
 
 ## One workspace for AI and apps
 
